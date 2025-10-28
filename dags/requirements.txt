@@ -1,2 +1,2 @@
-astronomer-cosmos==1.10.1
-dbt-fabric==1.9.6
+astronomer-cosmos==1.10.2
+dbt-fabric==1.9.2
